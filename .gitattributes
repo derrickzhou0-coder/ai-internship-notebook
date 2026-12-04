@@ -1,0 +1,4 @@
+*.md text eol=lf
+*.py text eol=lf
+operator-tests/**/*.py -text
+SHA256SUMS text eol=lf
